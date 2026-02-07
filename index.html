@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>happy rose day cupcake, wasn't there to give it to u irl, I hope this compensates, I love you sm 💗᪲</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(#ffe6f0,#ffd1e6);
+    overflow-x:hidden;
+    text-align:center;
+}
+
+/* COVER IMAGE */
+.hero{
+    height:100vh;
+    background:url("cover.jpg") center/cover no-repeat;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-shadow:0 0 15px rgba(0,0,0,0.6);
+}
+
+.hero h1{
+    font-size:55px;
+    margin:0;
+}
+
+.hero p{
+    font-size:22px;
+    background:rgba(255,20,147,0.6);
+    padding:10px 20px;
+    border-radius:20px;
+}
+
+/* SECTION */
+.section{
+    padding:60px 20px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    max-width:520px;
+    margin:auto;
+    box-shadow:0 15px 40px rgba(0,0,0,0.1);
+}
+
+.roses{
+    font-size:40px;
+}
+
+/* Floating roses/hearts */
+.floating{
+    position:fixed;
+    bottom:-20px;
+    font-size:24px;
+    animation:float 7s linear infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    100%{transform:translateY(-110vh);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- COVER -->
+<div class="hero">
+    <h1>Happy Rose Day 💗᪲</h1>
+    <p>happy rose day cupcake, wasn't there to give it to u irl, I hope this compensates, I love you sm 💗᪲🌹</p>
+</div>
+
+<!-- MESSAGE -->
+<div class="section">
+    <div class="card">
+        <div class="roses">🌹🌹🌹💗᪲🌹🌹🌹</div>
+        <h2>For You</h2>
+        <p>
+        Today’s for roses, soft moments, and someone who makes everything feel lighter.
+        Just a little page to say — you mean a lot to me.
+        </p>
+    </div>
+</div>
+
+<script>
+/* Floating roses + hearts */
+for(let i=0;i<35;i++){
+    let el=document.createElement("div");
+    el.className="floating";
+    el.innerHTML=Math.random()>0.5 ? "🌹" : "💗᪲";
+    el.style.left=Math.random()*100+"vw";
+    el.style.animationDuration=(5+Math.random()*5)+"s";
+    document.body.appendChild(el);
+}
+</script>
+
+</body>
+</html>
